@@ -13,21 +13,27 @@
   </head>
   <body>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: December 26, 2026 &middot; Reels Studio</p>
+    <p class="meta">Effective date: December 27, 2026 &middot; Reels Studio</p>
 
-    <p>Reels Studio is a single-user personal creator utility operated solely by its owner to upload original videos to their own YouTube channel. It is not offered as a public service and does not collect data from third-party users.</p>
+    <p>Reels Studio is a single-user personal creator utility operated solely by its owner to upload original videos to their own authorized YouTube and TikTok accounts. It is not offered as a public service and does not collect data from third-party users.</p>
 
-    <h2>Google API Data Accessed</h2>
+    <h2>Google / YouTube API Data Accessed</h2>
     <ul>
-      <li><strong><code>youtube.readonly</code>:</strong> Used solely to verify the channel ID and name before uploading.</li>
-      <li><strong><code>youtube.upload</code>:</strong> Used solely to upload video files explicitly approved by the channel owner.</li>
+      <li><strong><code>youtube.force-ssl</code> (incl. upload &amp; readonly):</strong> Used solely to verify the channel, upload owner-approved videos, manage playlists, and post owner-approved comments.</li>
+      <li><strong><code>yt-analytics.readonly</code>:</strong> Used solely to read the owner's channel performance metrics.</li>
+    </ul>
+
+    <h2>TikTok API Data Accessed</h2>
+    <ul>
+      <li><strong><code>user.info.basic</code>:</strong> Used solely to verify the authorized TikTok account before uploading.</li>
+      <li><strong><code>video.upload</code> &amp; <code>video.publish</code>:</strong> Used solely to send owner-approved video files as Inbox drafts or posts to the owner's own TikTok account.</li>
     </ul>
 
     <h2>How Data Is Used and Stored</h2>
     <ul>
       <li>OAuth tokens are stored strictly as encrypted environment secrets inside the owner's private workspace.</li>
-      <li>No Google user data is sold, shared with third parties, used for advertising, or used to train machine-learning models.</li>
-      <li>You can revoke access at any time from your <a href="https://myaccount.google.com/permissions">Google Account permissions page</a>.</li>
+      <li>No Google or TikTok user data is sold, shared with third parties, used for advertising, or used to train machine-learning models.</li>
+      <li>You can revoke access at any time from your <a href="https://myaccount.google.com/permissions">Google Account permissions page</a> or inside TikTok under <strong>Settings and privacy &rarr; Security &amp; permissions &rarr; Manage app permissions</strong>.</li>
     </ul>
 
     <h2>Google API Services User Data Policy</h2>

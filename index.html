@@ -20,10 +20,10 @@
     </header>
     <div class="card">
       <h2>What Reels Studio Does</h2>
-      <p>Reels Studio is a personal creator utility operated solely by its owner to prepare and upload original short-form animated videos (such as <em>The Making of a Legend</em>) to the owner's own YouTube channel.</p>
+      <p>Reels Studio is a personal creator utility operated solely by its owner to prepare and upload original short-form animated videos (such as <em>The Making of a Legend</em> and <em>Monster Hatchery</em>) to the owner's own authorized YouTube and TikTok accounts.</p>
       <ul>
-        <li>Reads the authorized channel's basic identity (<code>youtube.readonly</code>) to verify the correct destination channel.</li>
-        <li>Uploads owner-approved vertical video files (<code>youtube.upload</code>) to that channel.</li>
+        <li><strong>YouTube:</strong> Verifies channel identity, uploads owner-approved videos, manages playlists/comments, and reads analytics (<code>youtube.force-ssl</code>, <code>yt-analytics.readonly</code>).</li>
+        <li><strong>TikTok:</strong> Verifies account identity (<code>user.info.basic</code>) and sends owner-approved videos as drafts or private/published posts (<code>video.upload</code>, <code>video.publish</code>).</li>
       </ul>
     </div>
     <p>
